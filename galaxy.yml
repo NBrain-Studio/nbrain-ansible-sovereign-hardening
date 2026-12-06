@@ -1,0 +1,12 @@
+namespace: nbrain
+name: sovereign_mena
+version: 1.0.0
+readme: README.md
+authors:
+  - Eng. Nadeem Mohamed Badr El-Din <support@nbra.in>
+description: Ansible Galaxy collection automating Ubuntu/RHEL server & on-prem clinical GPU node hardening for Saudi NCA ECC-2:2024, SAMA CSF, Aramco CCC (SACS-002) & Egypt Law 151.
+license:
+  - MIT
+tags: [security, hardening, saudi, nca, sama, hipaa, linux, nbrain]
+repository: https://github.com/NBrain-Studio/nbrain-ansible-sovereign-hardening
+homepage: https://nbra.in

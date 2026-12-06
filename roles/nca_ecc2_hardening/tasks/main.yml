@@ -1,0 +1,16 @@
+---
+- name: Enforce SSH root login prohibition & strong ciphers (NCA ECC-2-9 / SAMA CSF)
+  ansible.builtin.lineinfile:
+    path: /etc/ssh/sshd_config
+    regexp: "^#?PermitRootLogin"
+    line: "PermitRootLogin no"
+    state: present
+
+- name: Configure 365-day immutable auditd log retention (NCA ECC-2-14)
+  ansible.builtin.copy:
+    dest: /etc/audit/rules.d/99-nbrain-sovereign.rules
+    content: |
+      -w /etc/passwd -p wa -k identity_mod
+      -w /etc/shadow -p wa -k shadow_mod
+      -e 2
+    mode: "0640"

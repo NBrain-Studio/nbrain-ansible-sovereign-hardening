@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-ansible-sovereign-verifier"
+version = "1.0.0"
+description = "Offline verifier for NBrain Ansible Galaxy Sovereign Hardening roles (NCA ECC-2, SAMA CSF, Aramco CCC)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+include = ["nbrain_ansible_check*"]
